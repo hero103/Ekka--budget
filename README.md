@@ -1,29 +1,48 @@
 # BudgetTechGuru
 
-**BudgetTechGuru** is a static affiliate website that helps users find the best budget laptops under $500.  
-It features product listings, detailed product pages with image galleries, and affiliate links to Amazon.
+**BudgetTechGuru** is a static affiliate site for budget laptops and related deals.
+The site uses plain HTML, CSS, and JavaScript, with product details loaded from
+`Mysite/products-data.js` for the dynamic `Mysite/product.html?id=...` page.
 
-## 🚀 Live Website
-Visit the site: [https://github.com/hero103/Ekka--budget\]
-## 🛠️ Technologies Used
+## Live website
+
+The GitHub Pages URL is:
+<https://hero103.github.io/Ekka--budget/>
+
+## Run locally
+
+There is no package installation or build step. From the repository root, start
+a local static server:
+
+```bash
+cd Mysite
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000/>. Product links such as
+<http://localhost:8000/product.html?id=HP-Pavilion-15> work with the same server.
+
+## Technologies
+
 - HTML5
 - CSS3
-- JavaScript (single‑page product template)
+- JavaScript
 
-## 📂 Pages
-- Home (`index.html`)
-- New Laptops
-- Refurbished Laptops
-- Clothing Deals
-- All Categories
-- Dynamic product pages (`product.html?id=...`)
+## Project structure
 
-## 📸 Images
-All product images are stored in the `images/` folder.
+- `Mysite/index.html` - home page
+- `Mysite/new-laptops.html` - new laptop listings
+- `Mysite/refurbished.html` - refurbished laptop listings
+- `Mysite/clothing.html` - clothing deals
+- `Mysite/categories.html` - category navigation
+- `Mysite/product.html` - dynamic product detail template
+- `Mysite/products-data.js` - product records and image paths
+- `Mysite/images/` - shared and product images
 
-## 📝 Notes
-This site is built with a static architecture and hosted on GitHub Pages.  
-Affiliate links are placeholders and should be replaced with actual affiliate tags.
+GitHub Pages deployment is configured in `.github/workflows/static.yml` to publish
+the contents of `Mysite/`; no `npm install` or build command is required.
 
-## 👤 Author
-Created by [Your Name] as a budget tech resource.
+## Notes
+
+Some links in `Mysite/products-data.js` use placeholder Amazon URLs and should be
+replaced with real affiliate URLs before production use.
